@@ -1,0 +1,2 @@
+- [x] Run `flutter clean` to clear build cache
+- [x] Run `flutter run` to launch in Android emulator
